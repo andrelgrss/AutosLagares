@@ -1,0 +1,40 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif; 
+}
+body { 
+    background: linear-gradient(to right, black, darkred); 
+    color: white; 
+    text-align: center; 
+}
+header, footer { 
+    padding: 20px; 
+    background: rgba(0,0,0,0.8); 
+}
+nav a { 
+    color: white; 
+    margin: 0 10px; 
+    text-decoration: none; 
+    transition: 0.3s; 
+}
+nav a:hover { 
+    color: red; 
+}
+.titulo { 
+    margin: 40px 0; 
+    font-size: 30px; 
+}
+.timeline {
+  width: 60%;
+  margin: auto;
+}
+
+.evento {
+  margin: 20px 0;
+  padding: 20px;
+  background: #111;
+  border-left: 5px solid red;
+  text-align: left;
+}
